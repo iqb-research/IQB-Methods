@@ -42,13 +42,14 @@ listing:
       categories: [eatPrepTBA, tutorial, slides, intro]
 ---
 
-::: {.light-mode}
-![](../logos/light/eat.png){width=150px fig-alt="educational assessment tools"}
+::: light-mode
+![](../logos/light/eat.png){width="150px" fig-alt="educational assessment tools"}
 :::
 
-::: {.dark-mode}
-![](../logos/dark/eat.png){width=150px fig-alt="educational assessment tools"}
+::: dark-mode
+![](../logos/dark/eat.png){width="150px" fig-alt="educational assessment tools"}
 :::
+
 On this page you can find workshop-slides for the different eat-packages.
 
 ## Workshops
