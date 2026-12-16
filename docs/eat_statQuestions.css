@@ -1,0 +1,9 @@
+/* Follow Quarto's active theme, including changes made with the theme toggle. */
+body.quarto-dark #listing-statistical-questions img[src$="/eatRep.png"] {
+  content: url("../logos/dark/eatRep.png");
+}
+
+body.quarto-dark #listing-statistical-questions img[src$="/eatModel.png"] {
+  content: url("../logos/dark/eatModel.png");
+}
+
